@@ -1,0 +1,564 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For My Lado | From Dodo</title>
+  <meta name="description" content="A little corner of the internet for our memories, our chats, and all the love I feel for my Lado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+
+  <!-- Floating hearts canvas -->
+  <div class="hearts" aria-hidden="true" id="hearts"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a class="nav-brand" href="#home">
+      <span class="nav-heart">♡</span>
+      <span>Dodo & Lado</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#story">Our Story</a>
+      <a href="#moments">Moments</a>
+      <a href="#lado">My Lado</a>
+      <a href="#replies">My Replies</a>
+      <a href="#promises">Promises</a>
+      <a href="#forever" class="nav-cta">Forever</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="home">
+    <div class="hero-inner">
+      <p class="eyebrow hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>a little place for our memories</span>
+        <span class="eyebrow-line"></span>
+      </p>
+      <p class="hero-for">For my</p>
+      <h1 class="hero-title">
+        <span class="hero-title-main">Lado</span>
+        <span class="hero-title-script">meri jaan, mera baccha</span>
+      </h1>
+      <p class="hero-letter">
+        Ek reason kaafi nahi hai. Tumhare bina to koi bhi din poora hi nahi lagta,
+        kyunki tumhare saath rehna mujhe ghar jaisa lagta hai.
+      </p>
+      <p class="hero-from">— with all my love, <span class="sig">Dodo</span></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#replies">Read my replies to you</a>
+        <a class="btn btn-ghost" href="#story">Our story</a>
+      </div>
+      <div class="hero-scroll">
+        <span class="scroll-dot"></span>
+        <span>scroll gently</span>
+      </div>
+    </div>
+    <div class="hero-side" aria-hidden="true">
+      <div class="polaroid polaroid-a">
+        <div class="polaroid-photo">
+          <div class="polaroid-art art-sunset">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A warm sunset">
+              <defs>
+                <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#f7d7c4"/>
+                  <stop offset="100%" stop-color="#e8a89a"/>
+                </linearGradient>
+              </defs>
+              <rect width="200" height="200" fill="url(#g1)"/>
+              <circle cx="100" cy="115" r="34" fill="#f6c9a8" opacity="0.9"/>
+              <path d="M0 140 Q50 120 100 138 T200 132 V200 H0 Z" fill="#d9a29a" opacity="0.7"/>
+              <path d="M0 158 Q60 145 120 155 T200 150 V200 H0 Z" fill="#c88f8b" opacity="0.6"/>
+              <g fill="none" stroke="#c98986" stroke-width="1.2" opacity="0.7">
+                <path d="M30 170 Q45 150 60 170"/>
+                <path d="M150 165 Q162 148 175 165"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <p class="polaroid-caption">you feel like home</p>
+      </div>
+      <div class="polaroid polaroid-b">
+        <div class="polaroid-photo">
+          <div class="polaroid-art art-note">
+            <div class="mini-note">
+              <p class="mini-note-to">my lado,</p>
+              <p class="mini-note-line">thank you for coming into my life.</p>
+              <p class="mini-note-line">stay just like this —</p>
+              <p class="mini-note-line">so lovely, and only mine.</p>
+              <p class="mini-note-sign">— dodo</p>
+            </div>
+          </div>
+        </div>
+        <p class="polaroid-caption">a note I mean</p>
+      </div>
+      <div class="floating-tag tag-a">my favourite person</div>
+      <div class="floating-tag tag-b">always you ♡</div>
+    </div>
+  </header>
+  <!-- A small love note ribbon -->
+  <div class="ribbon">
+    <div class="ribbon-inner">
+      <span>pyaar</span>
+      <span class="ribbon-dot">✦</span>
+      <span>care</span>
+      <span class="ribbon-dot">✦</span>
+      <span>sukoon</span>
+      <span class="ribbon-dot">✦</span>
+      <span>trust</span>
+      <span class="ribbon-dot">✦</span>
+      <span>my lado</span>
+      <span class="ribbon-dot">✦</span>
+      <span>my dodo</span>
+      <span class="ribbon-dot">✦</span>
+      <span>pyaar</span>
+      <span class="ribbon-dot">✦</span>
+      <span>care</span>
+      <span class="ribbon-dot">✦</span>
+      <span>sukoon</span>
+      <span class="ribbon-dot">✦</span>
+      <span>trust</span>
+      <span class="ribbon-dot">✦</span>
+      <span>my lado</span>
+      <span class="ribbon-dot">✦</span>
+      <span>my dodo</span>
+    </div>
+  </div>
+
+  <!-- Our Story -->
+  <section class="section section-story" id="story">
+    <div class="container">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>our story</span></p>
+          <h2 class="section-title">The way you became <span class="italic-accent">my home</span></h2>
+        </div>
+        <p class="section-lead">
+          Pata nahi kab aur kaise, par tum meri life ka sabse bada reason to smile ban gayi.
+          Yeh chhota sa page unhi baaton ke liye hai jo main hamesha mehsoos karta hoon.
+        </p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-card reveal">
+          <div class="story-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5V21H3V9.5Z"/><path d="M9 21v-6h6v6"/></svg>
+          </div>
+          <p class="story-card-label">what you feel like</p>
+          <h3>Ghar jaisa sukoon</h3>
+          <p>
+            Tumhare saath rehna mujhe ghar jaisa lagta hai. Woh tumhari chhoti chhoti baatein,
+            tumhara gussa, tumhara pyaar — sab kuch bohot pasand hai mujhe.
+          </p>
+        </article>
+
+        <article class="story-card reveal">
+          <div class="story-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg>
+          </div>
+          <p class="story-card-label">the little things</p>
+          <h3>Har pal, thoda special</h3>
+          <p>
+            Tumhare saath bitaya gaya har ek pal kaafi nahi lagta. Jitna bhi time bita lu,
+            mann kabhi bharta hi nahi hai — hamesha kam hi lagta hai.
+          </p>
+        </article>
+
+        <article class="story-card reveal">
+          <div class="story-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.35-10.2-8.7C.33 9.96 1.08 7.2 3.12 5.28 5.16 3.36 8.28 3.6 10.2 5.52L12 7.32l1.8-1.8c1.92-1.92 5.04-2.16 7.08-.24 2.04 1.92 2.79 4.68 1.32 7.02C19.5 16.65 12 21 12 21Z"/></svg>
+          </div>
+          <p class="story-card-label">the truth</p>
+          <h3>My most important person</h3>
+          <p>
+            Kabhi kabhi shayad main utna express nahi kar paata jitna tum deserve karti ho,
+            par you are the most important person in my life. Hamesha.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Moments / Memories -->
+  <section class="section section-moments" id="moments">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span>little memories</span><span class="eyebrow-line"></span></p>
+        <h2 class="section-title">Moments I keep <span class="italic-accent">close</span></h2>
+        <p class="section-lead">Kuch pal jo mere dil aur dimaag mein hamesha ke liye save ho gaye hain.</p>
+      </div>
+
+      <div class="moments-layout">
+        <div class="timeline">
+          <button class="memory reveal active" data-memory="hug">
+            <span class="memory-dot"></span>
+            <span class="memory-meta">a warm hug</span>
+            <span class="memory-title">"Thodi der aur ruku..."</span>
+          </button>
+          <button class="memory reveal" data-memory="firstkiss">
+            <span class="memory-dot"></span>
+            <span class="memory-meta">a flashback</span>
+            <span class="memory-title">The theatre wala first kiss</span>
+          </button>
+          <button class="memory reveal" data-memory="closeness">
+            <span class="memory-dot"></span>
+            <span class="memory-meta">trust & closeness</span>
+            <span class="memory-title">The moment that felt like heaven</span>
+          </button>
+          <button class="memory reveal" data-memory="after">
+            <span class="memory-dot"></span>
+            <span class="memory-meta">softest part</span>
+            <span class="memory-title">"Apne baby ki tarah pyaar karo"</span>
+          </button>
+          <button class="memory reveal" data-memory="day">
+            <span class="memory-dot"></span>
+            <span class="memory-meta">a day to keep</span>
+            <span class="memory-title">Kitten, scooty, Angry Potato & us</span>
+          </button>
+          <button class="memory reveal" data-memory="notes">
+            <span class="memory-dot"></span>
+            <span class="memory-meta">our favourite</span>
+            <span class="memory-title">Sharing notes about our feelings</span>
+          </button>
+        </div>
+
+        <div class="memory-panel reveal" id="memoryPanel" aria-live="polite">
+          <p class="memory-panel-label" id="memoryLabel">a warm hug</p>
+          <h3 class="memory-panel-title" id="memoryTitle">"Thodi der aur ruku..."</h3>
+          <div class="memory-panel-body" id="memoryBody">
+            <p>Jab tumne mujhe drop karte waqt pucha ki "thodi der aur ruku", main sach mein bohot khush ho gaya tha — bas yahi soch kar ki finally tumhe ache se hug karne ko milega.</p>
+            <p>Aur jab maine tumhe gale lagaya, woh itna soft, warm aur comforting feel hua ki andar se bohot saari feelings aa gayi. Uss ek hug mein itna sukoon tha jaise sab kuch theek ho.</p>
+          </div>
+          <div class="memory-panel-footer">
+            <span class="memory-panel-heart">♡</span>
+            <span class="memory-panel-note">saved in my heart</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- The Lado I adore -->
+  <section class="section section-lado" id="lado">
+    <div class="container">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>the lado i adore</span></p>
+          <h2 class="section-title">All the little things <span class="italic-accent">that are you</span></h2>
+        </div>
+        <p class="section-lead">
+          Tumhari har ek cheez irresistible hai mere liye. Yeh chhoti chhoti details hi toh tumhe
+          meri Lado banati hain.
+        </p>
+      </div>
+
+      <div class="facts-layout">
+        <div class="fact-group reveal">
+          <h3 class="fact-group-title"><span class="fact-group-icon">✦</span> her favourites</h3>
+          <ul class="fact-list">
+            <li class="fact"><span class="fact-key">Colour</span><span class="fact-val">Black & soft colours</span></li>
+            <li class="fact"><span class="fact-key">Flowers</span><span class="fact-val">Lotus, Sunflower, Water Lily, Rose</span></li>
+            <li class="fact"><span class="fact-key">Season</span><span class="fact-val">Autumn, breezy evenings, dramatic clouds</span></li>
+            <li class="fact"><span class="fact-key">Animals</span><span class="fact-val">Cats, dogs & all cute animals</span></li>
+            <li class="fact"><span class="fact-key">Place</span><span class="fact-val">Paris, Greece, Switzerland — greenery & mountains</span></li>
+            <li class="fact"><span class="fact-key">Scent</span><span class="fact-val">Wild Stone</span></li>
+          </ul>
+        </div>
+
+        <div class="fact-group reveal">
+          <h3 class="fact-group-title"><span class="fact-group-icon">♫</span> songs & stories</h3>
+          <ul class="fact-list">
+            <li class="fact"><span class="fact-key">Artists</span><span class="fact-val">Arijit Singh, Darshan Raval, Armaan Malik, Atif Aslam, Shreya Ghoshal, KK & more</span></li>
+            <li class="fact"><span class="fact-key">Genres</span><span class="fact-val">Rom-Com, Supernatural, Korean drama</span></li>
+            <li class="fact"><span class="fact-key">Vibe</span><span class="fact-val">A cosy movie, a soft song, and you next to me</span></li>
+          </ul>
+          <div class="fact-note">
+            <p>"Mujhe tumhare saath rehke hi aisa sukoon milta hai."</p>
+          </div>
+        </div>
+
+        <div class="fact-group reveal">
+          <h3 class="fact-group-title"><span class="fact-group-icon">❀</span> sweet cravings</h3>
+          <ul class="fact-list">
+            <li class="fact"><span class="fact-key">Desserts</span><span class="fact-val">Rasgulla, Gulab Jamun, Rasmalai, Rabdi</span></li>
+            <li class="fact"><span class="fact-key">Ice cream</span><span class="fact-val">Chocolate / Cookies & Cream</span></li>
+            <li class="fact"><span class="fact-key">Chocolate</span><span class="fact-val">Galaxy, Dairy Milk, KitKat, Hershey's</span></li>
+            <li class="fact"><span class="fact-key">Street food</span><span class="fact-val">Pani Puri, Chaat, Poha, Momos</span></li>
+            <li class="fact"><span class="fact-key">Comfort food</span><span class="fact-val">Dal + Rice + mashed potato + fries</span></li>
+            <li class="fact"><span class="fact-key">Go-to love</span><span class="fact-val">Pizza, pasta, ramen & honey chilli potato</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="appreciation reveal">
+        <div class="appreciation-mark">“</div>
+        <p class="appreciation-text">
+          Tumhari aankhein, tumhara face, aur jis tarah tum comfortable hoke mere paas hoti ho —
+          bahut hi pyaari aur khoobsurat lagti ho. Tum ek hi time pe itni cute aur itni special kaise lag sakti ho?
+        </p>
+        <p class="appreciation-sign">— Dodo, always in awe of you</p>
+      </div>
+    </div>
+  </section>
+  <!-- My Replies / Letters to her -->
+  <section class="section section-letters" id="replies">
+    <div class="container">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span>from dodo, to lado</span></p>
+          <h2 class="section-title">Replies to the words <span class="italic-accent">you gave me</span></h2>
+        </div>
+        <p class="section-lead">
+          Tumne apne dil ki baatein itni khoobsurati se likhi. Yeh mere jawab hain —
+          har ek message ke liye, dil se.
+        </p>
+      </div>
+
+      <div class="letters-layout">
+        <div class="letters-nav reveal" id="lettersNav">
+          <button class="letter-tab active" data-letter="seen">
+            <span class="letter-tab-num">01</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">You feel it too</span>
+              <span class="letter-tab-sub">to your "I love you so much" message</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="overwhelmed">
+            <span class="letter-tab-num">02</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">My heart is full</span>
+              <span class="letter-tab-sub">to your "overwhelmed" message</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="baccha">
+            <span class="letter-tab-num">03</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">Mera baccha</span>
+              <span class="letter-tab-sub">to your sweet promises</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="safe">
+            <span class="letter-tab-num">04</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">You can tell me everything</span>
+              <span class="letter-tab-sub">to your fears & overthinking</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="hurt">
+            <span class="letter-tab-num">05</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">I'm sorry, truly</span>
+              <span class="letter-tab-sub">when I hurt you</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="deepbond">
+            <span class="letter-tab-num">06</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">You were never "too much"</span>
+              <span class="letter-tab-sub">to your fear of sharing</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="trust">
+            <span class="letter-tab-num">07</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">You are my johari</span>
+              <span class="letter-tab-sub">to your trust in me</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="notlove">
+            <span class="letter-tab-num">08</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">It was love, even when I failed</span>
+              <span class="letter-tab-sub">when you doubted my love</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="future">
+            <span class="letter-tab-num">09</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">When the future feels heavy</span>
+              <span class="letter-tab-sub">to your fears about us</span>
+            </span>
+          </button>
+          <button class="letter-tab" data-letter="goodbye">
+            <span class="letter-tab-num">10</span>
+            <span class="letter-tab-text">
+              <span class="letter-tab-title">Always your Dodo</span>
+              <span class="letter-tab-sub">my reply to your goodbye</span>
+            </span>
+          </button>
+        </div>
+
+        <article class="letter-paper reveal" id="letterPaper" aria-live="polite">
+          <div class="letter-paper-top">
+            <p class="letter-paper-to" id="letterTo">To my Lado,</p>
+            <p class="letter-paper-date">from the bottom of my heart</p>
+          </div>
+          <h3 class="letter-paper-title" id="letterTitle">You feel it too</h3>
+          <div class="letter-paper-body" id="letterBody">
+            <p>Jab tumne likha ki tum mujhe dekh rahi thi exam mein, aur bas ek smile ka wait kar rahi thi — woh padh kar dil bhar aaya. Sach kahun, mera dhyaan bhi tum par hi tha. Tumhari ek jhalak bhi mere liye kaafi hoti hai.</p>
+            <p>Jo tumne kaha ki mere saath tum tension-free feel karti ho, woh mere liye sabse badi baat hai. Main hamesha chahta hoon ki tum mere paas safe feel karo, bina kisi darr ke, bina kuch chupaye.</p>
+            <p>Tumhari feelings kabhi "zyada" nahi hoti, Lado. Woh bas isliye hoti hain kyunki hum sach mein ek dusre ko feel karte hain. Aur mujhe yeh jaan kar sukoon milta hai ki tum mujhse khul kar baat kar pati ho.</p>
+          </div>
+          <p class="letter-paper-sign" id="letterSign">— tumhara Dodo ♡</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Promises -->
+  <section class="section section-promises" id="promises">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span>mere waade</span><span class="eyebrow-line"></span></p>
+        <h2 class="section-title">Not big promises, <span class="italic-accent">real ones</span></h2>
+        <p class="section-lead">Main bade promises nahi karunga. Par yeh kuch chhoti, sacchi baatein hain jo main dil se nibhana chahta hoon.</p>
+      </div>
+
+      <div class="promises-grid">
+        <div class="promise reveal">
+          <div class="promise-num">01</div>
+          <h3>I'll be there</h3>
+          <p>Chahe din accha ho ya mushkil — main tumhare saath hoon. Har call pe, har message pe, har pal.</p>
+        </div>
+        <div class="promise reveal">
+          <div class="promise-num">02</div>
+          <h3>I'll listen, properly</h3>
+          <p>Tumhari feelings kabhi "too much" nahi hongi mere liye. Main sirf sununga nahi, yaad bhi rakhunga aur dhyaan bhi dunga.</p>
+        </div>
+        <div class="promise reveal">
+          <div class="promise-num">03</div>
+          <h3>I'll show, not just say</h3>
+          <p>Pyaar sirf mann mein rakhne se nahi hota. Main apne actions se dikhane ki koshish karunga — har din, thoda aur.</p>
+        </div>
+        <div class="promise reveal">
+          <div class="promise-num">04</div>
+          <h3>I'll protect your smile</h3>
+          <p>Tumhari smile meri favourite cheez hai. Jo bhi tumhe hurt kare, uska dhyaan rakhunga ki woh repeat na ho.</p>
+        </div>
+        <div class="promise reveal">
+          <div class="promise-num">05</div>
+          <h3>I'll hold your hand</h3>
+          <p>Next time, main khud aage badh kar tumhara haath pakdunga — aur akele mein toh bilkul nahi chhodunga. Pakka.</p>
+        </div>
+        <div class="promise reveal">
+          <div class="promise-num">06</div>
+          <h3>Endless baccha-wala pyaar</h3>
+          <p>Tum meri chhoti si baby ho. Tumhe hamesha pampering, care aur dher saara pyaar milega mere se.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Little interactive "open when" / reasons -->
+  <section class="section section-openwhen" id="openwhen">
+    <div class="container openwhen-layout">
+      <div class="openwhen-intro reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span>open when</span></p>
+        <h2 class="section-title">Little notes for <span class="italic-accent">your heart</span></h2>
+        <p class="section-lead">
+          Jab bhi mann heavy lage, yahan aa jaana. Yeh chhote se notes sirf tumhare liye hain.
+        </p>
+        <div class="openwhen-jar" aria-hidden="true">
+          <div class="jar">
+            <div class="jar-lid"></div>
+            <div class="jar-body">
+              <span class="jar-heart jh1">♡</span>
+              <span class="jar-heart jh2">♡</span>
+              <span class="jar-heart jh3">♡</span>
+              <span class="jar-heart jh4">♥</span>
+              <span class="jar-heart jh5">♡</span>
+              <span class="jar-heart jh6">♥</span>
+            </div>
+            <div class="jar-label">for lado</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="openwhen-cards reveal">
+        <button class="ow-card" data-ow="miss">
+          <span class="ow-card-icon">☁</span>
+          <span class="ow-card-title">When you miss me</span>
+          <span class="ow-card-hint">tap to open</span>
+        </button>
+        <button class="ow-card" data-ow="overthink">
+          <span class="ow-card-icon">☾</span>
+          <span class="ow-card-title">When you overthink</span>
+          <span class="ow-card-hint">tap to open</span>
+        </button>
+        <button class="ow-card" data-ow="sad">
+          <span class="ow-card-icon">✿</span>
+          <span class="ow-card-title">When you feel sad</span>
+          <span class="ow-card-hint">tap to open</span>
+        </button>
+        <button class="ow-card" data-ow="smile">
+          <span class="ow-card-icon">☀</span>
+          <span class="ow-card-title">When you need a smile</span>
+          <span class="ow-card-hint">tap to open</span>
+        </button>
+
+        <div class="ow-note" id="owNote" aria-live="polite">
+          <p class="ow-note-label" id="owLabel">A little note</p>
+          <p class="ow-note-text" id="owText">Koi bhi card tap karo, aur yahan tumhare liye ek chhota sa message aayega.</p>
+          <p class="ow-note-sign">— Dodo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Forever / closing -->
+  <section class="section section-forever" id="forever">
+    <div class="container forever-inner">
+      <div class="forever-card reveal">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line"></span><span>always</span><span class="eyebrow-line"></span></p>
+        <h2 class="forever-title">You are my <span class="italic-accent">favourite reason</span></h2>
+        <p class="forever-text">
+          Tumhe dekh kar jo smile aati hai na, woh sirf tumhare saath hi aati hai.
+          Tumhari bindi, tumhare khule baal, tumhari hasi, tumhara gussa, tumhara pyaar —
+          sab kuch mere liye precious hai.
+        </p>
+        <p class="forever-text">
+          Main kahin nahi ja raha. Chahe distance ho, chahe mushkil din ho —
+          mera dil, mera time, aur meri poori duniya tumhare paas hi hai.
+        </p>
+        <div class="forever-heart-wrap" aria-hidden="true">
+          <svg class="forever-heart" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M32 54s-20-11.6-27.2-23.2C1.2 25.36 3.2 18 8.64 12.88 14.08 7.76 22.4 8.4 27.52 13.52L32 18l4.48-4.48c5.12-5.12 13.44-5.76 18.88-.64 5.44 5.12 7.44 12.48 3.84 18.16C52 42.4 32 54 32 54Z" fill="url(#hg)" />
+            <defs>
+              <linearGradient id="hg" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#e8a9a2"/>
+                <stop offset="1" stop-color="#c97f7a"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <p class="forever-big">I love you so much, Lado.</p>
+        <p class="forever-sign">— Hamesha tumhara, <span class="sig">Dodo</span> ❤️</p>
+
+        <button class="btn btn-primary btn-hug" id="hugBtn" type="button">
+          <span class="btn-hug-icon">♡</span>
+          <span>Tap for a virtual hug</span>
+        </button>
+        <p class="hug-message" id="hugMessage" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="sig">Dodo</span> <span class="footer-heart">♡</span> <span class="sig">Lado</span></p>
+      <p class="footer-note">Made with love, for the girl who feels like home.</p>
+      <p class="footer-small">Our little corner — just for us.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
